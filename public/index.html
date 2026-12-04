@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ParcelFlow — Active deliveries</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>ParcelFlow</h1>
+      <p class="subtitle">Active deliveries</p>
+    </header>
+
+    <p id="message" class="message" role="status" hidden></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Recipient</th>
+          <th>Address</th>
+          <th>Status</th>
+          <th><span class="visually-hidden">Actions</span></th>
+        </tr>
+      </thead>
+      <tbody id="deliveries-body"></tbody>
+    </table>
+
+    <p id="empty-state" class="empty-state" hidden>No active deliveries.</p>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
